@@ -7,3 +7,4 @@ print("b3 m2")
 =======
 print("b4 m")
 >>>>>>> b4
+print("nga 1")
